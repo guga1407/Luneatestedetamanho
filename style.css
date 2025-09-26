@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f7f1;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  color: #b2953b;
+}
+button {
+  background: #b2953b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #8a732c;
+}
+.measurer-card {
+  width: 200px;
+  height: 120px;
+  background: green;
+  margin: 20px auto;
+  border: 2px solid blue;
+  border-radius: 5px;
+}
+.measurer-ring {
+  width: 100px;
+  height: 100px;
+  border: 3px solid black;
+  border-radius: 50%;
+  margin: 20px auto;
+}
+.step {
+  display: none;
+}
+.step.active {
+  display: block;
+}
+.pagination span {
+  margin: 5px;
+  padding: 5px 10px;
+  border-radius: 50%;
+  border: 1px solid #b2953b;
+}
+.pagination .active {
+  background: #b2953b;
+  color: white;
+}
+.controls button {
+  background: none;
+  border: 2px solid green;
+  color: green;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  margin: 5px;
+}
+canvas#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}

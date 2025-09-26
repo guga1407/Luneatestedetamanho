@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lunea Glam - Medidor de Anel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>LUNEA GLAM</h1>
+    <p>Descubra o tamanho perfeito do seu anel</p>
+
+    <div id="step1" class="step active">
+      <h2>Passo 1</h2>
+      <p><b>Ajuste seu cartão bancário aqui</b></p>
+      <div id="card" class="measurer-card"></div>
+      <input type="range" id="cardSlider" min="0" max="100" value="50">
+      <div class="controls">
+        <button onclick="adjustCard(-1)">-</button>
+        <button onclick="adjustCard(1)">+</button>
+      </div>
+      <button onclick="nextStep()">Próximo</button>
+    </div>
+
+    <div id="step2" class="step">
+      <h2>Passo 2</h2>
+      <p><b>Ajuste um anel aqui</b></p>
+      <div id="ring" class="measurer-ring"></div>
+      <input type="range" id="ringSlider" min="0" max="100" value="50">
+      <div class="controls">
+        <button onclick="adjustRing(-1)">-</button>
+        <button onclick="adjustRing(1)">+</button>
+      </div>
+      <button onclick="nextStep()">Próximo</button>
+    </div>
+
+    <div id="step3" class="step">
+      <h2>🎉 Parabéns 🎉</h2>
+      <p>Você descobriu o tamanho do seu anel!</p>
+      <h3 id="finalResult"></h3>
+      <canvas id="confetti"></canvas>
+    </div>
+
+    <div class="pagination">
+      <span id="page1" class="active">1</span>
+      <span id="page2">2</span>
+      <span id="page3">3</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
